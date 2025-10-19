@@ -1,0 +1,15 @@
+Source: labyrinth
+Section: utils
+Priority: optional
+Maintainer: harcesz <your-email@example.com>
+Build-Depends: debhelper-compat (= 13), dh-python, python3-all, python3-gi, gir1.2-gtk-3.0, python3-cairo, python3-pillow, pkg-config
+Standards-Version: 4.6.0
+Homepage: https://github.com/labyrinth-team/labyrinth
+
+Package: labyrinth
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, python3, python3-gi, gir1.2-gtk-3.0, python3-cairo, python3-pillow
+Description: lightweight mind-mapping tool (ported to Python 3)
+ Labyrinth is a lightweight mind-mapping tool, written in Python using Gtk and
+ Cairo to do the drawing. This package is a port of the upstream source to Python 3
+ and updated packaging for Debian 12 (bookworm).
